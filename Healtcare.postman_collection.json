@@ -1,0 +1,685 @@
+{
+	"info": {
+		"_postman_id": "849b8c87-4016-4dd4-ad29-d0a48bfe5694",
+		"name": "Healtcare",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47760865",
+		"_collection_link": "https://ankitsinghrajput8634-2940656.postman.co/workspace/Ankit-Singh's-Workspace~9ab9ce8e-e222-4773-83cd-e285bdbf81cd/collection/47760865-849b8c87-4016-4dd4-ad29-d0a48bfe5694?action=share&source=collection_link&creator=47760865"
+	},
+	"item": [
+		{
+			"name": "User Register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Aditya Kumar",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "aditya@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "aditya",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/auth/register/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"register",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login User",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Aditya Kumar",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "email",
+							"value": "aditya@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "aditya",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/auth/login/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"login",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Patient",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg2MjkyLCJpYXQiOjE3NTY4ODU5OTIsImp0aSI6IjY0YjBiYmUwOWE0ODQ0NzliMGM5ODU3OThmNGE5NjcxIiwidXNlcl9pZCI6IjIifQ.Dq6e_DSPIl634HAej3ETPsZ_ByT_p0mQwQ505jobmGI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Aryan Raj",
+							"type": "text"
+						},
+						{
+							"key": "date_of_birth",
+							"value": "2006-08-28",
+							"type": "text"
+						},
+						{
+							"key": "gender",
+							"value": "Male",
+							"type": "text"
+						},
+						{
+							"key": "address",
+							"value": "Kanpur, UP",
+							"type": "text"
+						},
+						{
+							"key": "phone_number",
+							"value": "7452369874",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/patients/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"patients",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Patient",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg2MjkyLCJpYXQiOjE3NTY4ODU5OTIsImp0aSI6IjY0YjBiYmUwOWE0ODQ0NzliMGM5ODU3OThmNGE5NjcxIiwidXNlcl9pZCI6IjIifQ.Dq6e_DSPIl634HAej3ETPsZ_ByT_p0mQwQ505jobmGI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/patients/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"patients",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Patient By ID",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg2MjkyLCJpYXQiOjE3NTY4ODU5OTIsImp0aSI6IjY0YjBiYmUwOWE0ODQ0NzliMGM5ODU3OThmNGE5NjcxIiwidXNlcl9pZCI6IjIifQ.Dq6e_DSPIl634HAej3ETPsZ_ByT_p0mQwQ505jobmGI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/patients/2/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"patients",
+						"2",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Patient",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg2NjUxLCJpYXQiOjE3NTY4ODYzNTEsImp0aSI6IjIzYjUxZTVlZjkzNjRiM2I4ODYwZmRlMmNmNTkwNGE4IiwidXNlcl9pZCI6IjIifQ.pzyWu8BEYI4dIpsp8v1X-Ovt0O3vgfLsoVq9Qm8J33A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Aryan Raj",
+							"type": "text"
+						},
+						{
+							"key": "date_of_birth",
+							"value": "2004-12-26",
+							"type": "text"
+						},
+						{
+							"key": "gender",
+							"value": "Male",
+							"type": "text"
+						},
+						{
+							"key": "address",
+							"value": "Kanpur, UP",
+							"type": "text"
+						},
+						{
+							"key": "phone_number",
+							"value": "7856985236",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/patients/2/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"patients",
+						"2",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Patient",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Add Doctors",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg2NjUxLCJpYXQiOjE3NTY4ODYzNTEsImp0aSI6IjIzYjUxZTVlZjkzNjRiM2I4ODYwZmRlMmNmNTkwNGE4IiwidXNlcl9pZCI6IjIifQ.pzyWu8BEYI4dIpsp8v1X-Ovt0O3vgfLsoVq9Qm8J33A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Aakash",
+							"type": "text"
+						},
+						{
+							"key": "specialization",
+							"value": "Cardiologist",
+							"type": "text"
+						},
+						{
+							"key": "phone_number",
+							"value": "7856321458",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "akash856@gmail.com",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/doctors/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"doctors",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Doctors",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg2OTc0LCJpYXQiOjE3NTY4ODY2NzQsImp0aSI6ImRkMjk1ZTUzZDk2ZTRjZTg5NDE0ZGEwNjU0ZjA1NGJmIiwidXNlcl9pZCI6IjIifQ.UVuJolcv9MUVMeWzDPfRg4jv8guVMleyUBBCuNPxHOs",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/doctors/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"doctors",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Doctors by ID",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg2OTc0LCJpYXQiOjE3NTY4ODY2NzQsImp0aSI6ImRkMjk1ZTUzZDk2ZTRjZTg5NDE0ZGEwNjU0ZjA1NGJmIiwidXNlcl9pZCI6IjIifQ.UVuJolcv9MUVMeWzDPfRg4jv8guVMleyUBBCuNPxHOs",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/doctors/1/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"doctors",
+						"1",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Doctors Details",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg2OTc0LCJpYXQiOjE3NTY4ODY2NzQsImp0aSI6ImRkMjk1ZTUzZDk2ZTRjZTg5NDE0ZGEwNjU0ZjA1NGJmIiwidXNlcl9pZCI6IjIifQ.UVuJolcv9MUVMeWzDPfRg4jv8guVMleyUBBCuNPxHOs",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Aman Kumar",
+							"type": "text"
+						},
+						{
+							"key": "specialization",
+							"value": "Nurologist",
+							"type": "text"
+						},
+						{
+							"key": "phone_number",
+							"value": "7856321458",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "amank8563@gmail.com",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/doctors/1/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"doctors",
+						"1",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Doctors by ID",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg2OTc0LCJpYXQiOjE3NTY4ODY2NzQsImp0aSI6ImRkMjk1ZTUzZDk2ZTRjZTg5NDE0ZGEwNjU0ZjA1NGJmIiwidXNlcl9pZCI6IjIifQ.UVuJolcv9MUVMeWzDPfRg4jv8guVMleyUBBCuNPxHOs",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/doctors/2/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"doctors",
+						"2",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Map Doctors with Patient",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg3Njk0LCJpYXQiOjE3NTY4ODczOTQsImp0aSI6ImFhMjE5MzJkZjA0ZjQyMTg5MjYwNDUzOTdiNjI1ZjY0IiwidXNlcl9pZCI6IjIifQ.nBRvDlvKteRVE1JeBL_SOiK--aaCulwWL5N-8f-Vm6E",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "patient",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "doctor",
+							"value": "1",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/mappings/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"mappings",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Mapping",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg3Njk0LCJpYXQiOjE3NTY4ODczOTQsImp0aSI6ImFhMjE5MzJkZjA0ZjQyMTg5MjYwNDUzOTdiNjI1ZjY0IiwidXNlcl9pZCI6IjIifQ.nBRvDlvKteRVE1JeBL_SOiK--aaCulwWL5N-8f-Vm6E",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/mappings/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"mappings",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Map of Doctors/Patients",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg3Njk0LCJpYXQiOjE3NTY4ODczOTQsImp0aSI6ImFhMjE5MzJkZjA0ZjQyMTg5MjYwNDUzOTdiNjI1ZjY0IiwidXNlcl9pZCI6IjIifQ.nBRvDlvKteRVE1JeBL_SOiK--aaCulwWL5N-8f-Vm6E",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/mappings/2/doctors/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"mappings",
+						"2",
+						"doctors",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Mapping",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2ODg3Njk0LCJpYXQiOjE3NTY4ODczOTQsImp0aSI6ImFhMjE5MzJkZjA0ZjQyMTg5MjYwNDUzOTdiNjI1ZjY0IiwidXNlcl9pZCI6IjIifQ.nBRvDlvKteRVE1JeBL_SOiK--aaCulwWL5N-8f-Vm6E",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/mappings/1/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"mappings",
+						"1",
+						""
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
